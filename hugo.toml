@@ -31,6 +31,7 @@ theme = "hugo-blog-awesome"
   email = "lsequera@example.com"
   intro = "Bienvenido a mi sitio"
   description = "Este es un blog creado con Hugo y GitHub Pages"
+  avatar = "avatar.jpg"
 
 [[menu.main]]
   name = 'Inicio'

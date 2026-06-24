@@ -13,3 +13,44 @@ $spacing-full: 30px;
 .navbar .container {
   max-width: calc(1100px - (#{$spacing-full} * 2));
 }
+
+/* Custom theme-aware SVG avatar configuration */
+html {
+  --author-svg-color: #434648; /* Light theme color matching $text-base-color */
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not(.light) {
+    --author-svg-color: #babdc4; /* Dark theme color matching $dark-text-base-color */
+  }
+}
+
+html.dark {
+  --author-svg-color: #babdc4; /* Dark theme color matching $dark-text-base-color */
+}
+
+.intro-post-svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1184 / 896; /* Matches 1184x896 aspect ratio of the SVG */
+  margin: 2rem auto;
+  background-color: var(--author-svg-color);
+  mask-image: url('images/Intro.svg');
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-image: url('images/Intro.svg');
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  transition: background-color 0.3s ease;
+}
+
+/* Force all post content images to span the same width as the paragraphs while maintaining proportion */
+.page-content img,
+.page-content figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5rem auto;
+}

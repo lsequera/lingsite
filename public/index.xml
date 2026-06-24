@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Home on Lingsite Blog</title>
-    <link>https://lsequera.github.io/lingsite/</link>
+    <link>http://localhost:1313/lingsite/</link>
     <description>Recent content in Home on Lingsite Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>es-ES</language>
     <managingEditor>lsequera@example.com (lsequera)</managingEditor>
     <webMaster>lsequera@example.com (lsequera)</webMaster>
-    <lastBuildDate>Tue, 03 Feb 2026 20:14:08 -0500</lastBuildDate><atom:link href="https://lsequera.github.io/lingsite/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 03 Feb 2026 20:14:08 -0500</lastBuildDate><atom:link href="http://localhost:1313/lingsite/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Espacios Vectoriales</title>
-      <link>https://lsequera.github.io/lingsite/posts/espaciosvectoriales/</link>
+      <link>http://localhost:1313/lingsite/posts/espaciosvectoriales/</link>
       <pubDate>Tue, 03 Feb 2026 20:14:08 -0500</pubDate>
       <author>lsequera@example.com (lsequera)</author>
-      <guid>https://lsequera.github.io/lingsite/posts/espaciosvectoriales/</guid>
+      <guid>http://localhost:1313/lingsite/posts/espaciosvectoriales/</guid>
       
       <description>&lt;h1 id=&#34;la-potencia-de-la-abstracción-por-qué-nos-importan-los-espacios-vectoriales&#34;&gt;La potencia de la abstracción: ¿Por qué nos importan los espacios vectoriales?&lt;/h1&gt;
 &lt;p&gt;Hay ideas que son tan extraordinariamente buenas que terminan manifestándose en casi cualquier rincón de la ciencia y sus aplicaciones. En física, resulta casi natural formular la mayoría de las teorías en el lenguaje de los espacios vectoriales. De hecho, históricamente la intuición geométrica y física de los vectores se utilizó mucho antes de que la estructura matemática detrás de ellos fuera rigurosamente formalizada por matemáticos como Giuseppe Peano a finales del siglo XIX.&lt;/p&gt;</description>
@@ -23,10 +23,10 @@
     
     <item>
       <title>Introdución</title>
-      <link>https://lsequera.github.io/lingsite/posts/intro/</link>
+      <link>http://localhost:1313/lingsite/posts/intro/</link>
       <pubDate>Tue, 13 Jan 2026 21:04:35 -0500</pubDate>
       <author>lsequera@example.com (lsequera)</author>
-      <guid>https://lsequera.github.io/lingsite/posts/intro/</guid>
+      <guid>http://localhost:1313/lingsite/posts/intro/</guid>
       
       <description>&lt;h2 id=&#34;introducción&#34;&gt;Introducción&lt;/h2&gt;
 &lt;p&gt;Este pequeño sitio estático solo tiene el propósito de dejar registro de ideas asociadas a los intereses muy particulares de quien les comparte, y el objetivo fundamentalmente es servir de base para el aprendizaje y la reflexión personal, sin negar la posibilidad de que la información aquí contenida pueda ser utilizada por cualquier lector humano o por cualquier modelo de inteligencia artificial, de manera que todos salgamos favorecidos al crear y compartir.&lt;/p&gt;</description>
